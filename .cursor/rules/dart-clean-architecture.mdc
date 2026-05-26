@@ -1,0 +1,26 @@
+---
+description: Apply Dart Clean Architecture, SDLC workflow, and DevOps rules to Dart files
+globs: "lib/**/*.dart"
+alwaysApply: true
+---
+
+# Dart Clean Architecture Rules
+
+When working on Dart files, you must strictly follow these instructions:
+
+## 1. SDLC Workflow (Brainstorming & Planning)
+- **Do not write code directly** without a plan.
+- Propose an Implementation Plan first, detailing **at least two (2) approaches with trade-offs**.
+- Ask **at least three (3) questions** to align with the user before coding.
+- Verify changes compile and pass static analysis (`flutter analyze`) and tests (`flutter test`) successfully before finishing.
+- Reference: [.ai-rules/sdlc_workflow.md](file:///.ai-rules/sdlc_workflow.md)
+
+## 2. Architectural Boundaries & Coding Conventions
+- **Domain Layer**: No imports from UI packages (e.g. `material.dart`) or other layers. Pure business logic.
+- **KISS, DRY, SOLID**: Enforce clean abstractions, avoid duplication, and keep code simple.
+- **Modern Flutter APIs**: Do not use deprecated functions like `.withOpacity()`; use `.withValues(alpha: ...)` instead.
+- Reference: [.ai-rules/coding_conventions.md](file:///.ai-rules/coding_conventions.md)
+
+## 3. Git & Integration Rules
+- Branch names, conventional commit titles (<= 72 chars), and PR checklists must follow standard project parameters.
+- Reference: [.ai-rules/devops.md](file:///.ai-rules/devops.md)
